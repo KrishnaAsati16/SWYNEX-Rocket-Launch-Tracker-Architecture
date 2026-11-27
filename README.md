@@ -159,7 +159,7 @@ After the frontend is done, I would like to add pagination on the launch list, a
 | Backend development | Completed |
 | Database setup | Completed |
 | API testing | Completed (manual tests with `tests.http`) |
-| Frontend development | Not started |
+| Frontend development | Completed|
 
 This repository now contains the architecture documentation and the working backend with its database. The frontend will be built next.
 
